@@ -1,0 +1,9 @@
+ul li a {
+  text-decoration: none;
+}
+
+.active {
+  font-weight: bold;
+  text-decoration: underline;
+  color: rgb(126, 163, 215);
+}
